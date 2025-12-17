@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>complaint portal page</title>
+    <link rel="stylesheet" href="D:\xampp\htdocs\case study\css file.css">
+</head>
+<body>
+
+<center>
+    <h2>Civic Complaint Portal</h2>
+    <hr>
+</center>
+<form method="post"  action="login.php" enctype="multipart/form-data">
+    <center>
+    <table>
+        <tr>
+            <td>
+        <p>Please fill the details below to lodge your complaint.</p>
+            <table class="one" height="400px" width="400px" cellspacing="10px">
+        <tr>
+            <td>Name:</td>
+            <td><input type="text" placeholder="Enter your name" required="please required your name"></td>
+        </tr>
+
+        <tr>
+            <td>Email:</td>
+            <td><input type="email" placeholder="Enter your email"></td>
+        </tr>
+
+        <tr>
+            <td>Complaint Type:</td>
+            <td>
+                <select>
+                    <option value="4" disabled selected >Select Complaint Typec</option>
+                    <option >Garbage Issue</option>
+                    <option>Road Damage</option>
+                    <option>Water Leakage</option>
+                    <option>Street Light Issue</option>
+                    <option>Other</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Description:</td>
+            <td><textarea rows="4" placeholder="Describe your complaint"></textarea></td>
+        </tr>
+
+        <tr>
+            <td>Upload Photo:</td>
+            <td><input type="file"></td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <button type="submit">Submit Complaint</button>
+            </td>
+        </tr>
+    </table>
+    </td>
+</table>
+</center>
+</form>
+
+
+<hr>
+<body>
+
+
+</body>
+</html>

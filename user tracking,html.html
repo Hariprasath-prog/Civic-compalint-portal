@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+h1 {
+    margin-top: 30px;
+    color: #333;
+}
+form {
+    background: white;
+    width: 380px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.18);
+}
+label {
+    font-weight: bold;
+    color: #333;
+}
+input[type="text"] {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    font-size: 14px;
+}
+button {
+    width: 150px;
+    padding: 10px;
+    background: #0080ff;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+button:hover {
+    background: #0066cc;
+    color: white;
+}
+    </style>
+    <title>User Complaint Tracking</title>
+</head>
+<body>
+<center>
+    <h1>Track Your Complaint</h1>
+    <p>Enter your Complaint ID or Contact Number to view status.</p>
+    <hr>
+</center>
+<form action="user_status_result.html" method="get">
+    <center>
+    <table cellpadding="10">
+
+        <tr>
+            <td><label for="cid">Complaint ID:</label></td>
+            <td>
+                <input type="text" id="cid" name="cid" 
+                       placeholder="e.g., CMP-2025-001">
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="contact">OR Contact Number:</label></td>
+            <td>
+                <input type="text" id="contact" name="contact" 
+                       placeholder="Enter phone number">
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                    <button type="submit"><a href="D:\case study\user tracking result.html">
+                    Track Complaint</a></button>
+                </td>
+        </tr>
+
+    </table>
+    </center>
+</form>
+<hr>
+<center>
+    <h3>Tracking Help</h3>
+    <p>✔ Enter Complaint ID if you received one.<br>
+       ✔ If not, enter the phone number used du

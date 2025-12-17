@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Complaint Tracking</title>
+</head>
+<style>
+    center.one {
+        background-color: hwb(283 10% 0%);
+        padding: 10px;
+        border-radius: 1px;
+        width: 100%;
+    }
+    nav{
+        margin-bottom: 20px;
+        background-color: rgb(156, 205, 92);
+        padding: 15px;
+        width: 100%;
+    }
+    body{
+        background-color: silver;
+    }
+    tr.th {
+        background-color: rgb(65, 225, 177);
+        border-collapse: collapse;
+        width: 100%;
+    }
+</style>
+<body>
+<center class="one">
+    <h1>Admin – Complaint Tracking</h1>
+    <p>View, manage and update all complaints submitted by users.</p>
+</center>
+<hr>
+<nav>
+    <a href="D:\xampp\htdocs\case study\adminpage.html">Admin Home</a> |
+    <a href="track_complaints.html">Track Complaints</a> |
+    <a href="D:\xampp\htdocs\case study\homepage.html">Logout</a>
+</nav>
+<h2>All Complaints</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr class="th">
+        <th>Complaint ID</th>
+        <th>User Name</th>
+        <th>Issue Type</th>
+        <th>Location</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    <tr>
+        <td>CMP-2025-001</td>
+        <td>Ravi Kumar</td>
+        <td>Streetlight</td>
+        <td>4th Cross Road</td>
+        <td>Streetlight not working for 2 weeks.</td>
+        <td>Pending</td>
+        <td>
+            <a href="update_status.html?id=001">Update</a> |
+            <a href="resolve.html?id=001">Resolve</a>
+        </td>
+    </tr>
+    <tr>
+        <td>CMP-2025-002</td>
+        <td>Anitha</td>
+        <td>Road Damage</td>
+        <td>Park Street</td>
+        <td>Large pothole causing traffic issue.</td>
+        <td>In Progress</td>
+        <td>
+            <a href="update_status.html?id=002">Update</a> |
+            <a href="resolve.html?id=002">Resolve</a>
+        </td>
+    </tr>
+    <tr>
+        <td>CMP-2025-003</td>
+        <td>Rahul</td>
+        <td>Garbage</td>
+        <td>Main Market Area</td>
+        <td>Garbage not collected for 5 days.</td>
+        <td>Assigned</td>
+        <td>
+            <a href="update_status.html?id=003">Update</a> |
+            <a href="resolve.html?id=003">Resolve</a>
+        </td>
+    </tr>
+</table>
+<hr>
+<h2>Admin Notes</h2>
+<ul>
+    <li>Use "Update" to change the complaint status.</li>
+    <li>Use "Resolve" to mark the complaint as completed.</li>
+    <li>New complaints appear automatically when added by users.</li>
+</ul>
+<footer>
+    <hr>
+    <center>
+        <p>© 2025 Civic Complaint Portal – Admin Panel</p>
+    </center>
+</footer>
+</body>
+</html>

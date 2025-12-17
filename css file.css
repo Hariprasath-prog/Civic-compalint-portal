@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+table {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+input, textarea, select, button {
+    padding: 6px;
+    width: 95%;
+}
+
+button {
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+table.one {
+    background: rgb(0, 139, 120);
+    padding: 15px;
+    border-radius: 5px;
+}
+tr#one {
+    background: #04aa0c;
+    color: rgb(255, 255, 255);
+}
